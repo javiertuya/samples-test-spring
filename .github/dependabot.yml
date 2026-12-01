@@ -6,16 +6,6 @@ updates:
       interval: monthly
     open-pull-requests-limit: 20
 
-  - package-ecosystem: docker
-    directory: "/"
-    registries: "*"
-    ignore:
-      - dependency-name: "eclipse-temurin*"
-        update-types: ["version-update:semver-major"]
-    schedule:
-      interval: monthly
-    open-pull-requests-limit: 20
-      
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
