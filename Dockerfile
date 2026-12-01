@@ -1,6 +1,6 @@
 #Use a Docker Hardened Image. Note that this requires a login to pull the base image.
 #FROM eclipse-temurin:17.0.17_10-jre-alpine
-FROM dhi.io/eclipse-temurin:17-alpine3.22@sha256:94eee42f5d905cdb1f840491c08b6c3ea1843f896737cda2d34dcac1b481c01a
+FROM dhi.io/eclipse-temurin:17-alpine3.22@sha256:23e6a2a32ba5836be6a384ecc30e49d140269a0e124edb3aa39f1e1b917ca9e7
 
 #EXPOSE no se tiene en cuenta en Heroku, el puerto lo pone la aplicacion en la clase principal usando la variavble PORT
 EXPOSE 8080
