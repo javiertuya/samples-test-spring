@@ -11,11 +11,3 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 20
-
-registries:
-  dhi-io:
-    type: docker-registry
-    url: https://dhi.io
-    # Tokens must be also stored unser Secrets and variables -> Dependabot 
-    username: ${{ secrets.DOCKERHUB_USERNAME }}
-    password: ${{ secrets.DOCKERHUB_TOKEN }}
