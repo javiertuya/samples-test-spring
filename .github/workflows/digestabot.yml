@@ -14,7 +14,7 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
-    uses: javiertuya/digestabot-workflows/.github/workflows/docker-digests.yml@v1.0.0
+    uses: javiertuya/digestabot-workflows/.github/workflows/docker-digests.yml@v1.1.0
     with:
       image-name: samples-test-spring
       working-dir: .
