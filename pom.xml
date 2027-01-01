@@ -39,7 +39,7 @@
 
 		<selenium.version>4.54.0</selenium.version>
 		
-		<playwright.version>1.65.1</playwright.version>
+		<playwright.version>1.66.1</playwright.version>
 
 		<cucumber.version>8.1.0</cucumber.version>
 
